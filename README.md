@@ -37,7 +37,7 @@ target is rejected before a connection is made.
 ## Download
 
 Windows installers are attached to each
-[release](https://github.com/s7codes/z-proxy/releases/latest). Requires the WebView2 runtime,
+[release](https://github.com/s7kez/z-proxy/releases/latest). Requires the WebView2 runtime,
 which ships with Windows 10 and 11.
 
 ## Build from source
